@@ -1,0 +1,116 @@
+Example Bot Run Output
+======================
+
+This file shows example output from running the trading bot.
+
+======================================================================
+2024-01-15 10:00:00 - CryptoBot - INFO - ======================================================================
+2024-01-15 10:00:00 - CryptoBot - INFO - Crypto Trading Bot - Initializing
+2024-01-15 10:00:00 - CryptoBot - INFO - ======================================================================
+2024-01-15 10:00:00 - CryptoBot - INFO - Initialized WebSocket handler for pairs: ['BTC/USDT', 'ETH/USDT'], timeframes: ['1m', '1h', '4h']
+2024-01-15 10:00:00 - CryptoBot - INFO - RiskManager initialized: Equity=$10,000.00, Risk/Trade=0.75%, Daily Cap=2.50%, Max Exposure=3.00%
+2024-01-15 10:00:00 - CryptoBot - INFO - ExitManager initialized
+2024-01-15 10:00:00 - CryptoBot - INFO - PerformanceMonitor initialized
+2024-01-15 10:00:00 - CryptoBot - INFO - AlertManager initialized
+2024-01-15 10:00:00 - CryptoBot - INFO - Loaded state: 0 open trades
+2024-01-15 10:00:00 - CryptoBot - INFO - WebSocket handler thread started
+2024-01-15 10:00:03 - CryptoBot - INFO - WebSocket connection established successfully
+2024-01-15 10:00:03 - CryptoBot - INFO - Bot initialization completed successfully
+2024-01-15 10:00:03 - CryptoBot - INFO - Starting main trading loop...
+
+======================================================================
+2024-01-15 10:00:03 - CryptoBot - INFO - ======================================================================
+2024-01-15 10:00:03 - CryptoBot - INFO - Main Loop Iteration #1 - 2024-01-15 10:00:03
+2024-01-15 10:00:03 - CryptoBot - INFO - ======================================================================
+
+2024-01-15 10:00:03 - CryptoBot - INFO - [Step 1] Checking system health...
+2024-01-15 10:00:03 - CryptoBot - INFO - ✓ System health: System healthy
+
+2024-01-15 10:00:03 - CryptoBot - INFO - [Step 2] Updating data and indicators...
+2024-01-15 10:00:03 - CryptoBot - DEBUG - BTC/USDT: Price=$50,234.56
+2024-01-15 10:00:03 - CryptoBot - DEBUG - ETH/USDT: Price=$3,012.34
+2024-01-15 10:00:03 - CryptoBot - INFO - ✓ Updated data for 2 symbols
+
+2024-01-15 10:00:03 - CryptoBot - INFO - [Step 3] Checking pause conditions...
+2024-01-15 10:00:03 - CryptoBot - INFO - ✓ Trading active - no pause conditions
+
+2024-01-15 10:00:03 - CryptoBot - INFO - [Step 4] Processing exits for open trades...
+2024-01-15 10:00:03 - CryptoBot - INFO - ✓ No open trades to process
+
+2024-01-15 10:00:03 - CryptoBot - INFO - [Step 5] Checking entry signals...
+2024-01-15 10:00:03 - CryptoBot - INFO - Open positions: 0/3 - Checking for entries
+2024-01-15 10:00:03 - CryptoBot - INFO - Checking all filters for BTC/USDT
+2024-01-15 10:00:03 - CryptoBot - INFO - ADX Filter: PASSED - ADX=18.23 < threshold=25.0
+2024-01-15 10:00:03 - CryptoBot - INFO - EMA Trend Filter: PASSED - Price=$50,234.56 > EMA(200)=$49,500.00
+2024-01-15 10:00:03 - CryptoBot - INFO - Lower Low Filter: PASSED - Current low=$50,100.00, Min low (5 days)=$49,800.00 (not making new low)
+2024-01-15 10:00:03 - CryptoBot - INFO - Bollinger Contraction Filter: PASSED - Current BB width=0.0234, 40th percentile=0.0256 (low volatility)
+2024-01-15 10:00:03 - CryptoBot - INFO - Volume Filter: PASSED - Current volume=15,234,567, Threshold (70% of avg)=12,000,000, Avg=17,142,857
+2024-01-15 10:00:03 - CryptoBot - INFO - Filter Summary for BTC/USDT: 5/5 passed, Overall: PASS
+2024-01-15 10:00:03 - CryptoBot - INFO - Entry Signal Detection: Starting checks (Entry Price: $50,234.56, ATR: $500.00)
+2024-01-15 10:00:03 - CryptoBot - INFO - Price Low Check: PASSED - Price touched 3-5 day low at $50,100.00 (min in range: $50,050.00)
+2024-01-15 10:00:03 - CryptoBot - INFO - RSI/BB Check: PASSED - RSI=28.45 < 30 | Lower BB=$49,800.00, Current Low=$50,100.00, Touched=No
+2024-01-15 10:00:03 - CryptoBot - INFO - Reversal Candle Check: PASSED - Hammer: Yes | Bullish Engulfing: No
+2024-01-15 10:00:03 - CryptoBot - INFO - Volume Spike Check: PASSED - Current volume=15,234,567, Previous 3 avg=12,000,000, Threshold=18,000,000 (1.5×)
+2024-01-15 10:00:03 - CryptoBot - INFO - Candle Range Check: PASSED - Candle range=$234.56, ATR(14)=$500.00, Threshold=$2,000.00 (4×ATR)
+2024-01-15 10:00:03 - CryptoBot - INFO - Zero Volume Check: PASSED - Zero-volume candles in last 10: 0/2 allowed
+2024-01-15 10:00:03 - CryptoBot - INFO - Entry Signal Detection: SIGNAL DETECTED - All checks passed
+2024-01-15 10:00:03 - CryptoBot - INFO - Position Size Calculation: $75.00 risk / $1,234.56 price risk = 0.060753 base size
+2024-01-15 10:00:03 - CryptoBot - INFO - Final size (no volatility adjustment): 0.060753
+2024-01-15 10:00:03 - CryptoBot - INFO - Portfolio Exposure Check: PASSED - Current exposure: $0.00, New exposure: $3,049.23, Total: $3,049.23 (30.49%), Limit: $300.00 (3.00%)
+2024-01-15 10:00:03 - CryptoBot - INFO - ✓ Entry order placed: BTC/USDT @ $50,234.56, Size=0.060753
+
+2024-01-15 10:00:03 - CryptoBot - INFO - [Step 6] Managing pending orders...
+2024-01-15 10:00:03 - CryptoBot - INFO - ✓ Pending orders: 1
+
+2024-01-15 10:00:03 - CryptoBot - INFO - [Step 7] Updating performance metrics...
+2024-01-15 10:00:03 - CryptoBot - INFO - ✓ Daily metrics logged and summary sent
+
+2024-01-15 10:00:03 - CryptoBot - INFO - [Step 8] Loop completed in 0.45s, sleeping 59.55s
+
+======================================================================
+2024-01-15 10:01:03 - CryptoBot - INFO - ======================================================================
+2024-01-15 10:01:03 - CryptoBot - INFO - Main Loop Iteration #2 - 2024-01-15 10:01:03
+2024-01-15 10:01:03 - CryptoBot - INFO - ======================================================================
+
+2024-01-15 10:01:03 - CryptoBot - INFO - [Step 1] Checking system health...
+2024-01-15 10:01:03 - CryptoBot - INFO - ✓ System health: System healthy
+
+2024-01-15 10:01:03 - CryptoBot - INFO - [Step 2] Updating data and indicators...
+
+2024-01-15 10:01:03 - CryptoBot - INFO - [Step 6] Managing pending orders...
+2024-01-15 10:01:03 - CryptoBot - INFO - Order Filled: BTC/USDT_buy_1705314063 @ $50,234.56
+2024-01-15 10:01:03 - CryptoBot - INFO - ✓ Order filled: BTC/USDT_buy_1705314063
+
+... (continues every minute)
+
+======================================================================
+2024-01-15 10:15:03 - CryptoBot - INFO - ======================================================================
+2024-01-15 10:15:03 - CryptoBot - INFO - Main Loop Iteration #15 - 2024-01-15 10:15:03
+
+2024-01-15 10:15:03 - CryptoBot - INFO - [Step 4] Processing exits for open trades...
+2024-01-15 10:15:03 - CryptoBot - INFO - TP1 Hit for BTC/USDT: Closing 50% (0.030377) at $50,734.56, P&L=$15.18 (0.50%), Triggering breakeven stop
+2024-01-15 10:15:03 - CryptoBot - INFO - ✓ Trade closed: BTC/USDT @ $50,734.56, P&L=$15.18 (0.50%)
+2024-01-15 10:15:03 - CryptoBot - INFO - Trade Result Recorded: BTC/USDT - Entry=$50,234.56, Exit=$50,734.56, P&L=$15.18 (0.50%), Equity: $10,000.00 → $10,015.18, Consecutive Losses: 0
+
+... (continues)
+
+======================================================================
+2024-01-15 12:00:00 - CryptoBot - INFO - Daily counters reset (UTC 00:00)
+2024-01-15 12:00:00 - CryptoBot - INFO - Daily metrics logged: Equity=$10,234.56, Daily P&L=$234.56, Win Rate=65.00%, Sharpe=1.45, Max DD=-2.34%
+2024-01-15 12:00:00 - CryptoBot - INFO - ✓ Daily metrics logged and summary sent
+
+======================================================================
+2024-01-15 12:30:00 - CryptoBot - WARNING - ⚠️ Trading PAUSED: Sharpe ratio too low (0.65 < 0.8)
+2024-01-15 12:30:00 - CryptoBot - WARNING - [Step 3] Checking pause conditions...
+2024-01-15 12:30:00 - CryptoBot - WARNING - ⚠️ Trading PAUSED: Sharpe ratio too low (0.65 < 0.8)
+
+... (bot continues but skips trading steps when paused)
+
+======================================================================
+2024-01-15 13:00:00 - CryptoBot - INFO - Received keyboard interrupt, shutting down...
+2024-01-15 13:00:00 - CryptoBot - INFO - Shutting down bot...
+2024-01-15 13:00:00 - CryptoBot - INFO - WebSocket handler stopped
+2024-01-15 13:00:00 - CryptoBot - INFO - State saved
+2024-01-15 13:00:00 - CryptoBot - INFO - Performance report exported to performance_report.txt
+2024-01-15 13:00:00 - CryptoBot - INFO - Bot shutdown complete
+

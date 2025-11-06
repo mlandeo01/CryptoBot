@@ -1,0 +1,12 @@
+# Core dependencies for crypto trading bot
+ccxt>=4.0.0
+websocket-client>=1.6.0
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Additional utilities
+python-binance>=1.0.16  # Binance WebSocket and REST API client
+pytest>=7.4.0  # Testing framework
+

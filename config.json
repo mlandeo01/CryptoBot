@@ -1,0 +1,40 @@
+{
+  "exchange": {
+    "name": "binance",
+    "testnet": true,
+    "sandbox_mode": true
+  },
+  "trading_pairs": [
+    "BTC/USDT",
+    "ETH/USDT",
+    "BNB/USDT",
+    "ADA/USDT",
+    "SOL/USDT"
+  ],
+  "risk_parameters": {
+    "equity": 10000.0,
+    "risk_per_trade": 0.0075,
+    "daily_loss_cap": 0.025,
+    "max_open_positions": 3,
+    "max_position_size_percent": 0.1
+  },
+  "trading_hours": {
+    "enabled": true,
+    "start_time": "08:00",
+    "end_time": "22:00",
+    "timezone": "UTC"
+  },
+  "websocket": {
+    "reconnect_interval": 5,
+    "max_reconnect_attempts": 10,
+    "heartbeat_interval": 30
+  },
+  "logging": {
+    "level": "INFO",
+    "console_output": true,
+    "file_output": true,
+    "max_file_size_mb": 10,
+    "backup_count": 5
+  }
+}
+

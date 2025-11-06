@@ -1,0 +1,42 @@
+Example Test Suite Output
+==========================
+
+======================================================================
+Trading Bot Test Suite
+======================================================================
+Started: 2024-01-15 14:30:00
+
+Running test_data_pipeline... PASS ✓
+Running test_entry_signal_detection... PASS ✓
+Running test_position_sizing... PASS ✓
+Running test_exit_logic... PASS ✓
+Running test_risk_limits... PASS ✓
+Running test_order_execution... PASS ✓
+Running test_performance_calculations... PASS ✓
+Running test_full_system_test... PASS ✓
+
+======================================================================
+Test Results Summary
+======================================================================
+
+Total Tests: 8
+Passed: 8 ✓
+Failed: 0 ✗
+Duration: 45.23 seconds
+Status: ALL TESTS PASSED ✓
+
+Detailed Results:
+----------------------------------------------------------------------
+✓ test_data_pipeline: PASS (5.12s)
+✓ test_entry_signal_detection: PASS (8.45s)
+✓ test_position_sizing: PASS (3.21s)
+✓ test_exit_logic: PASS (4.56s)
+✓ test_risk_limits: PASS (2.34s)
+✓ test_order_execution: PASS (7.89s)
+✓ test_performance_calculations: PASS (6.12s)
+✓ test_full_system_test: PASS (7.54s)
+
+======================================================================
+
+Report saved to: test_report.txt
+
